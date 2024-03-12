@@ -1,0 +1,1 @@
+This is my general resume, not tailored to any specific roles! 
